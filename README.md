@@ -39,7 +39,7 @@ GIT_HOSTNAME=https://github.website.com
 PORT=3000
 ```
 
-__NOTE__: ORIGINS is mandatory and can contain regex (e.g. ```.*.my_organisation.com```)
+__NOTE__: `ORIGINS` is mandatory and accepts a comma-separated list of allowed hostnames without protocol, optionally with subdomain wildcards (`*`) and ports (e.g. `*.my_organisation.com,www.other.com,localhost:8080`).
 
 For Gitlab you also have to provide this environment variables:
 ```ini
